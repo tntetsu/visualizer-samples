@@ -1,0 +1,4 @@
+{
+  "title": "Integer division and remainder",
+  "code": "#include <stdio.h>\n\nint main(void) {\n    printf(\"%d\\n\", 7 / 2);\n    printf(\"%d\\n\", -7 / 2);\n    printf(\"%d\\n\", -7 % 3);\n    return 0;\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Integer division and remainder",
+  "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(7 / 2);\n        System.out.println(-7 / 2);\n        System.out.println(-7 % 3);\n    }\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "整数の割り算と余り",
+  "code": "print(7 // 2)\nprint(-7 // 2)\nprint(-7 % 3)\n"
+}

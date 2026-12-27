@@ -1,0 +1,4 @@
+{
+  "title": "Integer division and remainder",
+  "code": "print(7 // 2)\nprint(-7 // 2)\nprint(-7 % 3)\n"
+}

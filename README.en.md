@@ -41,6 +41,15 @@ Your code runs entirely in the browser and is never sent to a server.
 | `06-move-error` | Use a variable after it was moved (compile error) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.en.json&view=memory)) | Rust |
 | `07-push-back` | Use an old iterator after `push_back` (stops with an error) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back.en.json&view=memory)) | C++ |
 | `07-push-back-fixed` | Get the iterator again after `push_back` (the fix) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back-fixed.en.json&view=memory)) | C++ |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F08-int-div.en.json&view=exprtrace)) | Python |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F08-int-div.en.json&view=exprtrace)) | JavaScript |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-int-div.en.json&view=exprtrace)) | Java |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F08-int-div.en.json&view=exprtrace)) | C |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F08-int-div.en.json&view=exprtrace)) | C++ |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F08-int-div.en.json&view=exprtrace)) | Go |
+| `08-int-div` | Integer division and remainder (negative numbers give different answers by language) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F08-int-div.en.json&view=exprtrace)) | Rust |
+| `08-odd` | Check for odd numbers with `n % 2 == 1` (fails for negative numbers in some languages) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F08-odd.en.json&view=exprtrace)) | Python |
+| `08-odd` | Check for odd numbers with `n % 2 == 1` (fails for negative numbers in some languages) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-odd.en.json&view=exprtrace)) | Java |
 
 ## Languages and apps
 

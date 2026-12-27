@@ -1,0 +1,4 @@
+{
+  "title": "Integer division and remainder",
+  "code": "#include <iostream>\n\nint main() {\n    std::cout << 7 / 2 << std::endl;\n    std::cout << -7 / 2 << std::endl;\n    std::cout << -7 % 3 << std::endl;\n    return 0;\n}\n"
+}

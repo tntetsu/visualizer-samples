@@ -1,0 +1,4 @@
+{
+  "title": "整数の割り算と余り",
+  "code": "fn main() {\n    println!(\"{}\", 7 / 2);\n    println!(\"{}\", -7 / 2);\n    println!(\"{}\", -7 % 3);\n}\n"
+}

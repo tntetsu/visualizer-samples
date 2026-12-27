@@ -1,0 +1,4 @@
+{
+  "title": "Checking for odd numbers with a negative number",
+  "code": "n = -7\nprint(n % 2 == 1)\nprint(n % 2 != 0)\n"
+}

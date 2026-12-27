@@ -1,0 +1,4 @@
+{
+  "title": "負の数で奇数を判定する",
+  "code": "public class Main {\n    public static void main(String[] args) {\n        int n = -7;\n        System.out.println(n % 2 == 1);\n        System.out.println(n % 2 != 0);\n    }\n}\n"
+}

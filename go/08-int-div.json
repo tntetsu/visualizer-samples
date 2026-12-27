@@ -1,0 +1,4 @@
+{
+  "title": "整数の割り算と余り",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(7 / 2)\n\tfmt.Println(-7 / 2)\n\tfmt.Println(-7 % 3)\n}\n"
+}

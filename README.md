@@ -41,6 +41,15 @@
 | `06-move-error` | ムーブしたあとの変数を使う（コンパイルエラー）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.json&view=memory)） | Rust |
 | `07-push-back` | `push_back` のあとで、古いイテレーターを使う（途中で止まる）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back.json&view=memory)） | C++ |
 | `07-push-back-fixed` | `push_back` のあとで、イテレーターを取り直す（直した版）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back-fixed.json&view=memory)） | C++ |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F08-int-div.json&view=exprtrace)） | Python |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F08-int-div.json&view=exprtrace)） | JavaScript |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-int-div.json&view=exprtrace)） | Java |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F08-int-div.json&view=exprtrace)） | C |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F08-int-div.json&view=exprtrace)） | C++ |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F08-int-div.json&view=exprtrace)） | Go |
+| `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F08-int-div.json&view=exprtrace)） | Rust |
+| `08-odd` | `n % 2 == 1` で奇数を判定する（負の数で、言語によって外れる）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F08-odd.json&view=exprtrace)） | Python |
+| `08-odd` | `n % 2 == 1` で奇数を判定する（負の数で、言語によって外れる）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-odd.json&view=exprtrace)） | Java |
 
 ## 言語とアプリ
 
