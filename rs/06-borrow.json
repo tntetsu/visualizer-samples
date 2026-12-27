@@ -1,0 +1,4 @@
+{
+  "title": "参照を渡す（借用）",
+  "code": "fn show(t: &String) {\n    println!(\"{}\", t);\n}\n\nfn main() {\n    let s = String::from(\"hello\");\n    show(&s);\n    println!(\"{}\", s);\n}\n"
+}

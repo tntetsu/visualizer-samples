@@ -1,0 +1,4 @@
+{
+  "title": "Use await in the caller too",
+  "code": "async function task() {\n  console.log(\"task start\");\n  await null;\n  console.log(\"task end\");\n}\n\nasync function main() {\n  console.log(\"start\");\n  await task();\n  console.log(\"end\");\n}\n\nmain();\n"
+}

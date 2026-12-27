@@ -1,0 +1,4 @@
+{
+  "title": "String を渡す（ムーブ）",
+  "code": "fn show(t: String) {\n    println!(\"{}\", t);\n}\n\nfn main() {\n    let s = String::from(\"hello\");\n    show(s);\n    println!(\"done\");\n}\n"
+}

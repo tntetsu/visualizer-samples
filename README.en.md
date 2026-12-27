@@ -34,6 +34,11 @@ Your code runs entirely in the browser and is never sent to a server.
 | `03-plus` | String `+`, number `+`, and `int` overflow ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F03-plus.en.json&view=exprtrace)) | Java |
 | `04-append` | When `append` keeps sharing the underlying array and when it stops ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append.en.json&view=memory)) | Go |
 | `04-append-full` | Limit the capacity before `append` to disconnect from the original slice ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append-full.en.json&view=memory)) | Go |
+| `05-event-loop` | The order of sync code, promises, `await`, and `setTimeout` ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F05-event-loop.en.json&view=exectrace)) | JavaScript |
+| `05-event-loop-await` | Use `await` in the caller too, so it waits (the fix) ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F05-event-loop-await.en.json&view=exectrace)) | JavaScript |
+| `06-move` | Pass a `String` to a function (move) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move.en.json&view=memory)) | Rust |
+| `06-borrow` | Pass `&s` to a function (borrowing) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-borrow.en.json&view=memory)) | Rust |
+| `06-move-error` | Use a variable after it was moved (compile error) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.en.json&view=memory)) | Rust |
 
 ## Languages and apps
 

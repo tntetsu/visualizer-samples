@@ -34,6 +34,11 @@
 | `03-plus` | 文字列の `+` と数の `+`、`int` のあふれ（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F03-plus.json&view=exprtrace)） | Java |
 | `04-append` | `append` で元の配列の共有が続くときと切れるとき（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append.json&view=memory)） | Go |
 | `04-append-full` | 容量を区切ってから `append` し、元のスライスと切り離す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append-full.json&view=memory)） | Go |
+| `05-event-loop` | 同期のコード・`Promise`・`await`・`setTimeout` が動く順（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F05-event-loop.json&view=exectrace)） | JavaScript |
+| `05-event-loop-await` | 呼ぶ側にも `await` を書いて、終わるまで待つ（直した版）（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F05-event-loop-await.json&view=exectrace)） | JavaScript |
+| `06-move` | `String` を関数に渡す（ムーブ）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move.json&view=memory)） | Rust |
+| `06-borrow` | `&s` を関数に渡す（借用）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-borrow.json&view=memory)） | Rust |
+| `06-move-error` | ムーブしたあとの変数を使う（コンパイルエラー）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.json&view=memory)） | Rust |
 
 ## 言語とアプリ
 

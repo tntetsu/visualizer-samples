@@ -1,0 +1,4 @@
+{
+  "title": "同期・Promise・await・setTimeout の順",
+  "code": "const onTimeout = () => {\n  console.log(\"timeout\");\n};\n\nconst onThen = () => {\n  console.log(\"then\");\n};\n\nasync function task() {\n  console.log(\"task start\");\n  await null;\n  console.log(\"task end\");\n}\n\nconsole.log(\"start\");\nsetTimeout(onTimeout, 0);\nPromise.resolve().then(onThen);\ntask();\nconsole.log(\"end\");\n"
+}
