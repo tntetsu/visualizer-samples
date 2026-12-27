@@ -28,6 +28,8 @@ Your code runs entirely in the browser and is never sent to a server.
 |---|---|---|
 | `00-assign` | Changing `b` after `b = a` (sharing, copying, and moving) | All seven |
 | `00-assign-moved` | Using `a` after it was moved (a compile error; [open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F00-assign-moved.en.json&view=memory)) | Rust |
+| `01-default-arg` | A list used as a default argument is shared between calls ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg.en.json&view=memory)) | Python |
+| `01-default-arg-none` | Use `None` and create the list inside (the fix) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg-none.en.json&view=memory)) | Python |
 
 ## Languages and apps
 

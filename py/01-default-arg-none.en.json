@@ -1,0 +1,4 @@
+{
+  "title": "Use None and create the list inside",
+  "code": "def add(x, acc=None):\n    if acc is None:\n        acc = []\n    acc.append(x)\n    return acc\n\np = add(1)\nq = add(2)\nprint(p)\nprint(q)\n"
+}

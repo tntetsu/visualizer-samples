@@ -28,6 +28,8 @@
 |---|---|---|
 | `00-assign` | `b = a` のあとで `b` を変える（共有・コピー・ムーブの違い） | 7 言語すべて |
 | `00-assign-moved` | ムーブしたあとの `a` を使う（コンパイルエラーになる例。[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F00-assign-moved.json&view=memory)） | Rust |
+| `01-default-arg` | 引数の既定値に書いたリストが、呼び出しのあいだで共有される（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg.json&view=memory)） | Python |
+| `01-default-arg-none` | 既定値を `None` にして、中でリストを作る（直した版）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg-none.json&view=memory)） | Python |
 
 ## 言語とアプリ
 

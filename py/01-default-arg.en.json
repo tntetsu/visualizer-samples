@@ -1,0 +1,4 @@
+{
+  "title": "A list as a default argument",
+  "code": "def add(x, acc=[]):\n    acc.append(x)\n    return acc\n\np = add(1)\nq = add(2)\nprint(p)\nprint(q)\n"
+}
