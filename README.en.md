@@ -31,6 +31,7 @@ Your code runs entirely in the browser and is never sent to a server.
 | `01-default-arg` | A list used as a default argument is shared between calls ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg.en.json&view=memory)) | Python |
 | `01-default-arg-none` | Use `None` and create the list inside (the fix) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg-none.en.json&view=memory)) | Python |
 | `02-swap` | `swap` by value (no effect) and `swap` with pointers ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F02-swap.en.json&view=memory)) | C |
+| `03-plus` | String `+`, number `+`, and `int` overflow ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F03-plus.en.json&view=exprtrace)) | Java |
 
 ## Languages and apps
 

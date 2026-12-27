@@ -1,0 +1,4 @@
+{
+  "title": "String + and number +, and int overflow",
+  "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(1 + 2 + \"3\");\n        System.out.println(\"1\" + 2 + 3);\n        System.out.println(\"1\" + (2 + 3));\n        int max = Integer.MAX_VALUE;\n        System.out.println(max + 1);\n    }\n}\n"
+}
