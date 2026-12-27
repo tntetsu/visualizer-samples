@@ -69,3 +69,7 @@ https://tntetsu.github.io/PyVisualizer/?code=<URL of the JSON>&view=memory
 
 - `code`: the URL of the JSON file, encoded with `encodeURIComponent()`. If you host it on another site, that server must allow cross-origin requests (CORS).
 - `view`: the view to open first, such as `memory`, `trace` (variables), `state` (call stack), `exprtrace` (expression evaluation), or `controlflow`.
+
+## License
+
+[MIT License](LICENSE)

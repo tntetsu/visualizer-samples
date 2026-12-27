@@ -73,3 +73,7 @@ https://tntetsu.github.io/PyVisualizer/?code=<JSON の URL>&view=memory
 ## 関連する記事
 
 - [JSVisualizer で見るプログラムの動き](https://qiita.com/tntetsu/items/ec78facbf92f4d6f9b7a)（Qiita）：12 種類のビューの紹介。JavaScript を使います
+
+## ライセンス
+
+[MIT License](LICENSE)
