@@ -1,0 +1,71 @@
+# visualizer-samples
+
+> [日本語の README](README.md)
+
+**Sample programs** for the **Visualizer** family: web apps that run a program one step at a time and draw what's happening. There are samples in seven languages (JavaScript, Python, Java, C, C++, Go, and Rust), and each one opens and runs in your browser from a link.
+
+The "try it" links in our articles load their code from here. This repository holds only the sample data. The apps themselves live in the repositories listed under [Languages and apps](#languages-and-apps).
+
+## See it in action
+
+If you change `b` after `b = a`, does `a` change too? It depends on the language.
+
+| Python: two variables point to one list | Rust: ownership moves to `b`, and `a` can't be used |
+|---|---|
+| ![Arrows from a and b point to the same list](images/en-py-memory.png) | ![a is marked moved, and only b points to the value on the heap](images/en-rs-memory.png) |
+
+**Try it:** [JavaScript](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F00-assign.en.json&view=memory) · [Python](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F00-assign.en.json&view=memory) · [Java](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F00-assign.en.json&view=memory) · [C](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F00-assign.en.json&view=memory) · [C++](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F00-assign.en.json&view=memory) · [Go](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F00-assign.en.json&view=memory) · [Rust](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F00-assign.en.json&view=memory)
+
+1. Open a link and the code is already loaded. There's nothing to install and no account needed.
+2. Press **▶ Run** to open the memory diagram.
+3. Step forward and back with the buttons at the top. Switch tabs to see the same run in a different view.
+
+Your code runs entirely in the browser and is never sent to a server.
+
+## Samples
+
+| File name | What it shows | Languages |
+|---|---|---|
+| `00-assign` | Changing `b` after `b = a` (sharing, copying, and moving) | All seven |
+| `00-assign-moved` | Using `a` after it was moved (a compile error; [open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F00-assign-moved.en.json&view=memory)) | Rust |
+
+## Languages and apps
+
+| Language | Samples | App | Repository |
+|---|---|---|---|
+| JavaScript | [`js/`](js/) | [JSVisualizer](https://tntetsu.github.io/JSVisualizer/) | [GitHub](https://github.com/tntetsu/JSVisualizer) |
+| Python | [`py/`](py/) | [PyVisualizer](https://tntetsu.github.io/PyVisualizer/) | [GitHub](https://github.com/tntetsu/PyVisualizer) |
+| Java | [`java/`](java/) | [JavaVisualizer](https://tntetsu.github.io/JavaVisualizer/) | [GitHub](https://github.com/tntetsu/JavaVisualizer) |
+| C | [`c/`](c/) | [CVisualizer](https://tntetsu.github.io/CppVisualizer/c/) | [GitHub](https://github.com/tntetsu/CppVisualizer) |
+| C++ | [`cpp/`](cpp/) | [CppVisualizer](https://tntetsu.github.io/CppVisualizer/) | [GitHub](https://github.com/tntetsu/CppVisualizer) |
+| Go | [`go/`](go/) | [GoVisualizer](https://tntetsu.github.io/GoVisualizer/) | [GitHub](https://github.com/tntetsu/GoVisualizer) |
+| Rust | [`rs/`](rs/) | [RsVisualizer](https://tntetsu.github.io/RsVisualizer/) | [GitHub](https://github.com/tntetsu/RsVisualizer) |
+
+The JavaScript sample links open in [JSVisualizer-preview](https://tntetsu.github.io/JSVisualizer-preview/), a preview of the new version.
+
+## File format
+
+Each file is one sample: a JSON object with a title and the code.
+
+```json
+{
+  "title": "Change b after b = a",
+  "code": "a = [1, 2, 3]\nb = a\n..."
+}
+```
+
+- `<language>/<number>-<name>.json`: Japanese title
+- `<language>/<number>-<name>.en.json`: English title (same code)
+
+The number is the installment of the article series that uses the sample.
+
+## Link to your own code
+
+Every app accepts the URL of a JSON file in this format through the `code` parameter and opens with that code loaded. It's handy for course materials and articles.
+
+```
+https://tntetsu.github.io/PyVisualizer/?code=<URL of the JSON>&view=memory
+```
+
+- `code`: the URL of the JSON file, encoded with `encodeURIComponent()`. If you host it on another site, that server must allow cross-origin requests (CORS).
+- `view`: the view to open first, such as `memory`, `trace` (variables), `state` (call stack), `exprtrace` (expression evaluation), or `controlflow`.
