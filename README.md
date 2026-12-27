@@ -32,6 +32,8 @@
 | `01-default-arg-none` | 既定値を `None` にして、中でリストを作る（直した版）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg-none.json&view=memory)） | Python |
 | `02-swap` | 値を渡す `swap`（効かない）と、ポインタを渡す `swap`（[開く](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F02-swap.json&view=memory)） | C |
 | `03-plus` | 文字列の `+` と数の `+`、`int` のあふれ（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F03-plus.json&view=exprtrace)） | Java |
+| `04-append` | `append` で元の配列の共有が続くときと切れるとき（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append.json&view=memory)） | Go |
+| `04-append-full` | 容量を区切ってから `append` し、元のスライスと切り離す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append-full.json&view=memory)） | Go |
 
 ## 言語とアプリ
 

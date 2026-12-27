@@ -1,0 +1,4 @@
+{
+  "title": "append で共有が続くとき・切れるとき",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 4)\n\tb := append(a, 10)\n\tb[0] = 99\n\tfmt.Println(a, b)\n\n\tc := append(b, 20)\n\tc[1] = 77\n\tfmt.Println(b, c)\n}\n"
+}

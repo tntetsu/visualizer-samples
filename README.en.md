@@ -32,6 +32,8 @@ Your code runs entirely in the browser and is never sent to a server.
 | `01-default-arg-none` | Use `None` and create the list inside (the fix) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F01-default-arg-none.en.json&view=memory)) | Python |
 | `02-swap` | `swap` by value (no effect) and `swap` with pointers ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F02-swap.en.json&view=memory)) | C |
 | `03-plus` | String `+`, number `+`, and `int` overflow ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F03-plus.en.json&view=exprtrace)) | Java |
+| `04-append` | When `append` keeps sharing the underlying array and when it stops ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append.en.json&view=memory)) | Go |
+| `04-append-full` | Limit the capacity before `append` to disconnect from the original slice ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F04-append-full.en.json&view=memory)) | Go |
 
 ## Languages and apps
 

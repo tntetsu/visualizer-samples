@@ -1,0 +1,4 @@
+{
+  "title": "3 つ目の数で容量を区切ってから append する",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 4)\n\tb := append(a[:3:3], 10)\n\tb[0] = 99\n\tfmt.Println(a, b)\n}\n"
+}
