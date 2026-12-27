@@ -1,0 +1,4 @@
+{
+  "title": "push_back のあとでイテレーターを取り直す",
+  "code": "#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> v = {1, 2, 3};\n    auto it = v.begin();\n    std::cout << *it << std::endl;\n    v.push_back(4);\n    it = v.begin();\n    std::cout << *it << std::endl;\n    return 0;\n}\n"
+}

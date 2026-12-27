@@ -39,6 +39,8 @@
 | `06-move` | `String` を関数に渡す（ムーブ）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move.json&view=memory)） | Rust |
 | `06-borrow` | `&s` を関数に渡す（借用）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-borrow.json&view=memory)） | Rust |
 | `06-move-error` | ムーブしたあとの変数を使う（コンパイルエラー）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.json&view=memory)） | Rust |
+| `07-push-back` | `push_back` のあとで、古いイテレーターを使う（途中で止まる）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back.json&view=memory)） | C++ |
+| `07-push-back-fixed` | `push_back` のあとで、イテレーターを取り直す（直した版）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back-fixed.json&view=memory)） | C++ |
 
 ## 言語とアプリ
 

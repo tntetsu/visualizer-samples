@@ -39,6 +39,8 @@ Your code runs entirely in the browser and is never sent to a server.
 | `06-move` | Pass a `String` to a function (move) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move.en.json&view=memory)) | Rust |
 | `06-borrow` | Pass `&s` to a function (borrowing) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-borrow.en.json&view=memory)) | Rust |
 | `06-move-error` | Use a variable after it was moved (compile error) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F06-move-error.en.json&view=memory)) | Rust |
+| `07-push-back` | Use an old iterator after `push_back` (stops with an error) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back.en.json&view=memory)) | C++ |
+| `07-push-back-fixed` | Get the iterator again after `push_back` (the fix) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F07-push-back-fixed.en.json&view=memory)) | C++ |
 
 ## Languages and apps
 
