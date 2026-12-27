@@ -1,0 +1,4 @@
+{
+  "title": "Making a grid with [[0] * 3] * 3",
+  "code": "grid = [[0] * 3] * 3\ngrid[0][0] = 1\nprint(grid)\n"
+}

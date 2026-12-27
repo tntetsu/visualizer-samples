@@ -1,0 +1,4 @@
+{
+  "title": "Building each row with a comprehension",
+  "code": "grid = [[0] * 3 for _ in range(3)]\ngrid[0][0] = 1\nprint(grid)\n"
+}

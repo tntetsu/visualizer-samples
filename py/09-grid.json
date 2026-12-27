@@ -1,0 +1,4 @@
+{
+  "title": "[[0] * 3] * 3 で表を作る",
+  "code": "grid = [[0] * 3] * 3\ngrid[0][0] = 1\nprint(grid)\n"
+}

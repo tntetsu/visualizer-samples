@@ -50,6 +50,8 @@
 | `08-int-div` | 整数の割り算と余り（負の数で、言語によって答えが変わる）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F08-int-div.json&view=exprtrace)） | Rust |
 | `08-odd` | `n % 2 == 1` で奇数を判定する（負の数で、言語によって外れる）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F08-odd.json&view=exprtrace)） | Python |
 | `08-odd` | `n % 2 == 1` で奇数を判定する（負の数で、言語によって外れる）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-odd.json&view=exprtrace)） | Java |
+| `09-grid` | `[[0] * 3] * 3` で作った表は、3 行が同じリストになる（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid.json&view=memory)） | Python |
+| `09-grid-fixed` | 内包表記で 1 行ずつ作り、行を別々のリストにする（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid-fixed.json&view=memory)） | Python |
 
 ## 言語とアプリ
 
