@@ -1,0 +1,4 @@
+{
+  "title": "Change b after b = a",
+  "code": "import java.util.Arrays;\n\npublic class Main {\n    public static void main(String[] args) {\n        int[] a = {1, 2, 3};\n        int[] b = a;\n        b[0] = 99;\n        System.out.println(Arrays.toString(a));\n        System.out.println(Arrays.toString(b));\n    }\n}\n"
+}

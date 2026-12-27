@@ -1,0 +1,4 @@
+{
+  "title": "Change b after b = a",
+  "code": "const a = [1, 2, 3];\nconst b = a;\nb[0] = 99;\nconsole.log(a);\nconsole.log(b);\n"
+}

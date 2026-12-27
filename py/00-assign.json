@@ -1,0 +1,4 @@
+{
+  "title": "b = a のあとで b を変える",
+  "code": "a = [1, 2, 3]\nb = a\nb[0] = 99\nprint(a)\nprint(b)\n"
+}

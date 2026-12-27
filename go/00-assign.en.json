@@ -1,0 +1,4 @@
+{
+  "title": "Change b after b = a",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := [3]int{1, 2, 3}\n\tb := a\n\tb[0] = 99\n\tfmt.Println(a, b)\n\n\ts := []int{1, 2, 3}\n\tt := s\n\tt[0] = 99\n\tfmt.Println(s, t)\n}\n"
+}

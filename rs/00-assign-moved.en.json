@@ -1,0 +1,4 @@
+{
+  "title": "Use a after it was moved (compile error)",
+  "code": "fn main() {\n    let a = vec![1, 2, 3];\n    let mut b = a;\n    b[0] = 99;\n    println!(\"{:?}\", a);\n    println!(\"{:?}\", b);\n}\n"
+}
