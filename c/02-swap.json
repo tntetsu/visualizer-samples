@@ -1,0 +1,4 @@
+{
+  "title": "値渡しの swap とポインタの swap",
+  "code": "#include <stdio.h>\n\nvoid swap_value(int a, int b) {\n    int tmp = a;\n    a = b;\n    b = tmp;\n}\n\nvoid swap_pointer(int *p, int *q) {\n    int tmp = *p;\n    *p = *q;\n    *q = tmp;\n}\n\nint main(void) {\n    int x = 1;\n    int y = 2;\n    swap_value(x, y);\n    printf(\"%d %d\\n\", x, y);\n    swap_pointer(&x, &y);\n    printf(\"%d %d\\n\", x, y);\n    return 0;\n}\n"
+}
