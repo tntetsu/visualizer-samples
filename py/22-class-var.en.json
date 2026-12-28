@@ -1,0 +1,4 @@
+{
+  "title": "A list shared through a class variable",
+  "code": "class Team:\n    members = []\n\n    def add(self, name):\n        self.members.append(name)\n\nred = Team()\nblue = Team()\nred.add(\"Aki\")\nr = red.members\nb = blue.members\nprint(r)\nprint(b)\n"
+}

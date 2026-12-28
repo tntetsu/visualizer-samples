@@ -1,0 +1,4 @@
+{
+  "title": "return のあとで動く finally",
+  "code": "public class Main {\n    static int work() {\n        int x = 1;\n        try {\n            return x;\n        } finally {\n            x = 2;\n            System.out.println(\"x = \" + x);\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(work());\n    }\n}\n"
+}

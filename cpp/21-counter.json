@@ -1,0 +1,4 @@
+{
+  "title": "2 つのスレッドで同じ変数を増やす",
+  "code": "#include <iostream>\n#include <thread>\n\nint count = 0;\n\nvoid work() {\n    for (int i = 0; i < 2; i++) {\n        count++;\n    }\n}\n\nint main() {\n    std::thread t1(work);\n    std::thread t2(work);\n    t1.join();\n    t2.join();\n    std::cout << count << std::endl;\n    return 0;\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "引数の中身を変える・引数に代入する",
+  "code": "#include <stdio.h>\n\nvoid change(int b[]) {\n    static int other[] = {7, 8, 9};\n    b[0] = 99;\n    b = other;\n    b[1] = 55;\n}\n\nint main(void) {\n    int a[] = {1, 2, 3};\n    change(a);\n    printf(\"%d %d %d\\n\", a[0], a[1], a[2]);\n    return 0;\n}\n"
+}

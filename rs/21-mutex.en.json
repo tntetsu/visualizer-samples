@@ -1,0 +1,4 @@
+{
+  "title": "Sharing with Arc and Mutex",
+  "code": "use std::sync::{Arc, Mutex};\nuse std::thread;\n\nfn work(count: Arc<Mutex<i32>>) {\n    for _ in 0..2 {\n        *count.lock().unwrap() += 1;\n    }\n}\n\nfn main() {\n    let count = Arc::new(Mutex::new(0));\n    let c1 = Arc::clone(&count);\n    let c2 = Arc::clone(&count);\n    let t1 = thread::spawn(move || work(c1));\n    let t2 = thread::spawn(move || work(c2));\n    t1.join().unwrap();\n    t2.join().unwrap();\n    println!(\"{}\", *count.lock().unwrap());\n}\n"
+}

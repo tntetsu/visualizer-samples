@@ -1,0 +1,4 @@
+{
+  "title": "ロックで数え漏れを防ぐ",
+  "code": "import threading\nimport time\n\ncount = 0\nlock = threading.Lock()\n\ndef work():\n    global count\n    with lock:\n        n = count\n        time.sleep(0.1)\n        count = n + 1\n\nt1 = threading.Thread(target=work)\nt2 = threading.Thread(target=work)\nt1.start()\nt2.start()\nt1.join()\nt2.join()\nprint(count)\n"
+}

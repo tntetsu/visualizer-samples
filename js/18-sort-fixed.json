@@ -1,0 +1,4 @@
+{
+  "title": "比べる関数を渡した sort",
+  "code": "const a = [10, 9, 1];\na.sort((x, y) => x - y);\nconsole.log(a);\n"
+}

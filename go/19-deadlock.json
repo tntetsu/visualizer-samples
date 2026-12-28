@@ -1,0 +1,4 @@
+{
+  "title": "受け取り手のいない送信",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int)\n\tch <- 1\n\tfmt.Println(<-ch)\n}\n"
+}

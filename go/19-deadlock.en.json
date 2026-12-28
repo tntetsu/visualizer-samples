@@ -1,0 +1,4 @@
+{
+  "title": "A send with no receiver",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int)\n\tch <- 1\n\tfmt.Println(<-ch)\n}\n"
+}

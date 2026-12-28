@@ -1,0 +1,4 @@
+{
+  "title": "Changing a parameter's contents, then reassigning it",
+  "code": "def change(b):\n    b[0] = 99\n    b = [7, 8, 9]\n    b[1] = 55\n\na = [1, 2, 3]\nchange(a)\nprint(a)\n"
+}

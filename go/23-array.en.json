@@ -1,0 +1,4 @@
+{
+  "title": "Passing an array",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc change(b [3]int) {\n\tb[0] = 99\n\tb = [3]int{7, 8, 9}\n\tb[1] = 55\n}\n\nfunc main() {\n\ta := [3]int{1, 2, 3}\n\tchange(a)\n\tfmt.Println(a)\n}\n"
+}

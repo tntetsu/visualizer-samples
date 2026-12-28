@@ -1,0 +1,4 @@
+{
+  "title": "A lost update between two threads",
+  "code": "public class Main {\n    static int count = 0;\n\n    static void work() {\n        int n = count;\n        try {\n            Thread.sleep(100);\n        } catch (InterruptedException e) {\n        }\n        count = n + 1;\n    }\n\n    public static void main(String[] args) throws InterruptedException {\n        Thread t1 = new Thread(() -> work());\n        Thread t2 = new Thread(() -> work());\n        t1.start();\n        t2.start();\n        t1.join();\n        t2.join();\n        System.out.println(count);\n    }\n}\n"
+}

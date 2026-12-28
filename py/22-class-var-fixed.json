@@ -1,0 +1,4 @@
+{
+  "title": "インスタンスごとにリストを作る",
+  "code": "class Team:\n    def __init__(self):\n        self.members = []\n\n    def add(self, name):\n        self.members.append(name)\n\nred = Team()\nblue = Team()\nred.add(\"Aki\")\nr = red.members\nb = blue.members\nprint(r)\nprint(b)\n"
+}

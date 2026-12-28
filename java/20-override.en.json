@@ -1,0 +1,4 @@
+{
+  "title": "return inside finally",
+  "code": "public class Main {\n    static int work() {\n        try {\n            return 1;\n        } finally {\n            return 2;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(work());\n    }\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Changing a parameter's contents, then reassigning it",
+  "code": "import java.util.Arrays;\n\npublic class Main {\n    static void change(int[] b) {\n        b[0] = 99;\n        b = new int[] {7, 8, 9};\n        b[1] = 55;\n    }\n\n    public static void main(String[] args) {\n        int[] a = {1, 2, 3};\n        change(a);\n        System.out.println(Arrays.toString(a));\n    }\n}\n"
+}

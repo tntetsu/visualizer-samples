@@ -1,0 +1,4 @@
+{
+  "title": "sort が数を並べる順",
+  "code": "const a = [10, 9, 1];\na.sort();\nconsole.log(a);\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "vector を値で渡す",
+  "code": "#include <iostream>\n#include <vector>\n\nvoid change(std::vector<int> b) {\n    b[0] = 99;\n    b = {7, 8, 9};\n    b[1] = 55;\n}\n\nint main() {\n    std::vector<int> a = {1, 2, 3};\n    change(a);\n    for (int x : a) {\n        std::cout << x << \" \";\n    }\n    std::cout << std::endl;\n    return 0;\n}\n"
+}

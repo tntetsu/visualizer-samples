@@ -1,0 +1,4 @@
+{
+  "title": "Two threads incrementing one variable (compile error)",
+  "code": "use std::thread;\n\nfn main() {\n    let mut count = 0;\n    let t1 = thread::spawn(|| {\n        count += 1;\n    });\n    let t2 = thread::spawn(|| {\n        count += 1;\n    });\n    t1.join().unwrap();\n    t2.join().unwrap();\n    println!(\"{}\", count);\n}\n"
+}

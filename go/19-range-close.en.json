@@ -1,0 +1,4 @@
+{
+  "title": "Closing the channel after the last send",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc send(ch chan int) {\n\tfor i := 1; i <= 2; i++ {\n\t\tch <- i\n\t}\n\tclose(ch)\n}\n\nfunc main() {\n\tch := make(chan int)\n\tgo send(ch)\n\tfor n := range ch {\n\t\tfmt.Println(n)\n\t}\n}\n"
+}

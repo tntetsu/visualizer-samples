@@ -81,6 +81,34 @@
 | `17-raii` | デストラクタが呼ばれる時と順番（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-raii.json&view=lifetime)） | C++ |
 | `17-new` | `new` したまま `delete` しない（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-new.json&view=lifetime)） | C++ |
 | `17-unique` | `unique_ptr` に片付けを任せる（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-unique.json&view=lifetime)） | C++ |
+| `18-sort` | `sort` が数を並べる順（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F18-sort.json&view=colorbox)） | JavaScript |
+| `18-sort-fixed` | 比べる関数を渡した `sort`（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F18-sort-fixed.json&view=state)） | JavaScript |
+| `19-deadlock` | 受け取り手のいない送信（デッドロック）（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-deadlock.json&view=state)） | Go |
+| `19-goroutine` | ゴルーチンから送る（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-goroutine.json&view=state)） | Go |
+| `19-range` | 閉じないチャネルを `range` で読む（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-range.json&view=state)） | Go |
+| `19-range-close` | 送り終わったらチャネルを閉じる（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-range-close.json&view=state)） | Go |
+| `20-value` | `return` のあとで動く `finally`（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F20-value.json&view=exectrace)） | Java |
+| `20-override` | `finally` の中の `return`（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F20-override.json&view=exectrace)） | Java |
+| `21-lost` | 2 つのスレッドの数え漏れ（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F21-lost.json&view=state)） | Python |
+| `21-lost-lock` | ロックで数え漏れを防ぐ（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F21-lost-lock.json&view=state)） | Python |
+| `21-lost` | 2 つのスレッドの数え漏れ（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F21-lost.json&view=state)） | Java |
+| `21-lost` | 2 つのゴルーチンの数え漏れ（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F21-lost.json&view=state)） | Go |
+| `21-counter` | 2 つのスレッドで同じ変数を増やす（データ競合）（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F21-counter.json&view=state)） | C++ |
+| `21-mutex` | `mutex` で守って増やす（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F21-mutex.json&view=state)） | C++ |
+| `21-counter-error` | 2 つのスレッドで同じ変数を増やす（コンパイルエラー）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F21-counter-error.json&view=state)） | Rust |
+| `21-mutex` | `Arc` と `Mutex` で共有する（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F21-mutex.json&view=state)） | Rust |
+| `22-class-var` | クラス変数のリストの共有（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-class-var.json&view=objgraph)） | Python |
+| `22-class-var-fixed` | インスタンスごとにリストを作る（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-class-var-fixed.json&view=objgraph)） | Python |
+| `22-assign` | インスタンスに代入したとき（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-assign.json&view=objgraph)） | Python |
+| `23-param` | 引数の中身を変える・引数に代入する（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F23-param.json&view=state)） | JavaScript |
+| `23-param` | 引数の中身を変える・引数に代入する（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F23-param.json&view=state)） | Python |
+| `23-param` | 引数の中身を変える・引数に代入する（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F23-param.json&view=state)） | Java |
+| `23-param` | 引数の中身を変える・引数に代入する（[開く](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F23-param.json&view=state)） | C |
+| `23-value` | `vector` を値で渡す（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F23-value.json&view=state)） | C++ |
+| `23-ref` | `vector` を参照で渡す（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F23-ref.json&view=state)） | C++ |
+| `23-slice` | スライスを渡す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-slice.json&view=state)） | Go |
+| `23-array` | 配列を渡す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-array.json&view=state)） | Go |
+| `23-ref` | `&mut` で渡す（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F23-ref.json&view=state)） | Rust |
 
 ## 言語とアプリ
 

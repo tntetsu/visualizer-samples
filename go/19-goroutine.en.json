@@ -1,0 +1,4 @@
+{
+  "title": "Sending from a goroutine",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc send(ch chan int) {\n\tch <- 1\n}\n\nfunc main() {\n\tch := make(chan int)\n\tgo send(ch)\n\tfmt.Println(<-ch)\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Passing with &mut",
+  "code": "fn change(b: &mut Vec<i32>) {\n    b[0] = 99;\n    *b = vec![7, 8, 9];\n    b[1] = 55;\n}\n\nfn main() {\n    let mut a = vec![1, 2, 3];\n    change(&mut a);\n    println!(\"{:?}\", a);\n}\n"
+}

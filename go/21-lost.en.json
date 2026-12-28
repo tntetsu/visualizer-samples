@@ -1,0 +1,4 @@
+{
+  "title": "A lost update between two goroutines",
+  "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n\t\"time\"\n)\n\nvar count = 0\n\nfunc work(wg *sync.WaitGroup) {\n\tdefer wg.Done()\n\tn := count\n\ttime.Sleep(100 * time.Millisecond)\n\tcount = n + 1\n}\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\twg.Add(2)\n\tgo work(&wg)\n\tgo work(&wg)\n\twg.Wait()\n\tfmt.Println(count)\n}\n"
+}

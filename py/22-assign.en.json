@@ -1,0 +1,4 @@
+{
+  "title": "Assigning to the instance",
+  "code": "class Team:\n    members = []\n\nred = Team()\nblue = Team()\nred.members = [\"Aki\"]\nprint(red.members)\nprint(blue.members)\nprint(Team.members)\n"
+}

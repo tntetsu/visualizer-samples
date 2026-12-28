@@ -81,6 +81,34 @@ Your code runs entirely in the browser and is never sent to a server.
 | `17-raii` | when destructors run, and in what order ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-raii.en.json&view=lifetime)) | C++ |
 | `17-new` | `new` without `delete` ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-new.en.json&view=lifetime)) | C++ |
 | `17-unique` | letting `unique_ptr` clean up ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-unique.en.json&view=lifetime)) | C++ |
+| `18-sort` | the order `sort` puts numbers in ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F18-sort.en.json&view=colorbox)) | JavaScript |
+| `18-sort-fixed` | `sort` with a comparison function ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F18-sort-fixed.en.json&view=state)) | JavaScript |
+| `19-deadlock` | a send with no receiver (deadlock) ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-deadlock.en.json&view=state)) | Go |
+| `19-goroutine` | sending from a goroutine ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-goroutine.en.json&view=state)) | Go |
+| `19-range` | ranging over a channel that is never closed ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-range.en.json&view=state)) | Go |
+| `19-range-close` | closing the channel after the last send ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F19-range-close.en.json&view=state)) | Go |
+| `20-value` | `finally` runs after `return` ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F20-value.en.json&view=exectrace)) | Java |
+| `20-override` | `return` inside `finally` ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F20-override.en.json&view=exectrace)) | Java |
+| `21-lost` | a lost update between two threads ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F21-lost.en.json&view=state)) | Python |
+| `21-lost-lock` | preventing the lost update with a lock ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F21-lost-lock.en.json&view=state)) | Python |
+| `21-lost` | a lost update between two threads ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F21-lost.en.json&view=state)) | Java |
+| `21-lost` | a lost update between two goroutines ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F21-lost.en.json&view=state)) | Go |
+| `21-counter` | two threads incrementing one variable (data race) ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F21-counter.en.json&view=state)) | C++ |
+| `21-mutex` | incrementing under a `mutex` ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F21-mutex.en.json&view=state)) | C++ |
+| `21-counter-error` | two threads incrementing one variable (compile error) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F21-counter-error.en.json&view=state)) | Rust |
+| `21-mutex` | sharing with `Arc` and `Mutex` ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F21-mutex.en.json&view=state)) | Rust |
+| `22-class-var` | a list shared through a class variable ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-class-var.en.json&view=objgraph)) | Python |
+| `22-class-var-fixed` | one list per instance ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-class-var-fixed.en.json&view=objgraph)) | Python |
+| `22-assign` | assigning to the instance ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F22-assign.en.json&view=objgraph)) | Python |
+| `23-param` | changing a parameter's contents, then reassigning it ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F23-param.en.json&view=state)) | JavaScript |
+| `23-param` | changing a parameter's contents, then reassigning it ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F23-param.en.json&view=state)) | Python |
+| `23-param` | changing a parameter's contents, then reassigning it ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F23-param.en.json&view=state)) | Java |
+| `23-param` | changing a parameter's contents, then reassigning it ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F23-param.en.json&view=state)) | C |
+| `23-value` | passing a `vector` by value ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F23-value.en.json&view=state)) | C++ |
+| `23-ref` | passing a `vector` by reference ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F23-ref.en.json&view=state)) | C++ |
+| `23-slice` | passing a slice ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-slice.en.json&view=state)) | Go |
+| `23-array` | passing an array ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-array.en.json&view=state)) | Go |
+| `23-ref` | passing with `&mut` ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F23-ref.en.json&view=state)) | Rust |
 
 ## Languages and apps
 
