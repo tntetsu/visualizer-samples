@@ -52,6 +52,9 @@
 | `08-odd` | `n % 2 == 1` で奇数を判定する（負の数で、言語によって外れる）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-odd.json&view=exprtrace)） | Java |
 | `09-grid` | `[[0] * 3] * 3` で作った表は、3 行が同じリストになる（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid.json&view=memory)） | Python |
 | `09-grid-fixed` | 内包表記で 1 行ずつ作り、行を別々のリストにする（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid-fixed.json&view=memory)） | Python |
+| `10-defer` | `defer` した呼び出しが動く時と順番（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer.json&view=lifetime)） | Go |
+| `10-defer-loop` | ループの中の `defer`（関数の終わりまで動かない）（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop.json&view=lifetime)） | Go |
+| `10-defer-loop-fixed` | 1 回分を関数に分けた `defer`（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop-fixed.json&view=lifetime)） | Go |
 
 ## 言語とアプリ
 

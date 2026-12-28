@@ -52,6 +52,9 @@ Your code runs entirely in the browser and is never sent to a server.
 | `08-odd` | Check for odd numbers with `n % 2 == 1` (fails for negative numbers in some languages) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F08-odd.en.json&view=exprtrace)) | Java |
 | `09-grid` | A grid made with `[[0] * 3] * 3`: all three rows are the same list ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid.en.json&view=memory)) | Python |
 | `09-grid-fixed` | Build each row with a comprehension so the rows are separate lists ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F09-grid-fixed.en.json&view=memory)) | Python |
+| `10-defer` | When deferred calls run, and in what order ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer.en.json&view=lifetime)) | Go |
+| `10-defer-loop` | `defer` inside a loop (nothing runs until the function ends) ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop.en.json&view=lifetime)) | Go |
+| `10-defer-loop-fixed` | `defer` in a function of its own, once per iteration ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop-fixed.en.json&view=lifetime)) | Go |
 
 ## Languages and apps
 

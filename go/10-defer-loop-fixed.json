@@ -1,0 +1,4 @@
+{
+  "title": "1 回分を関数に分けた defer",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc closeFile(i int) {\n\tfmt.Println(\"close\", i)\n}\n\nfunc process(i int) {\n\tfmt.Println(\"open\", i)\n\tdefer closeFile(i)\n}\n\nfunc work() {\n\tfor i := 1; i <= 2; i++ {\n\t\tprocess(i)\n\t}\n}\n\nfunc main() {\n\twork()\n}\n"
+}

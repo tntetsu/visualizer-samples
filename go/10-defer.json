@@ -1,0 +1,4 @@
+{
+  "title": "defer が動く順番",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc show(id string, n int) {\n\tfmt.Println(id, n)\n}\n\nfunc work() {\n\tn := 1\n\tdefer show(\"A\", n)\n\tn = 2\n\tdefer show(\"B\", n)\n\tn = 3\n\tshow(\"C\", n)\n}\n\nfunc main() {\n\twork()\n\tfmt.Println(\"done\")\n}\n"
+}

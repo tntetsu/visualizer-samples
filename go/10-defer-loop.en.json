@@ -1,0 +1,4 @@
+{
+  "title": "defer inside a loop",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc closeFile(i int) {\n\tfmt.Println(\"close\", i)\n}\n\nfunc work() {\n\tfor i := 1; i <= 2; i++ {\n\t\tfmt.Println(\"open\", i)\n\t\tdefer closeFile(i)\n\t}\n}\n\nfunc main() {\n\twork()\n}\n"
+}
