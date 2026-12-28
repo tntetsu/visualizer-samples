@@ -1,0 +1,4 @@
+{
+  "title": "Lambda captures [&] and [=]",
+  "code": "#include <iostream>\n\nint main() {\n    int i = 0;\n    auto by_ref = [&]() { return i; };\n    auto by_copy = [=]() { return i; };\n    i = 3;\n    std::cout << by_ref() << std::endl;\n    std::cout << by_copy() << std::endl;\n    return 0;\n}\n"
+}

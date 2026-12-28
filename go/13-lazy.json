@@ -1,0 +1,4 @@
+{
+  "title": "map と filter が動く順番",
+  "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"iter\"\n\t\"slices\"\n)\n\nfunc twice(x int) int {\n\tfmt.Println(\"twice\", x)\n\treturn x * 2\n}\n\nfunc big(x int) bool {\n\tfmt.Println(\"big?\", x)\n\treturn x > 2\n}\n\nfunc mapped(items iter.Seq[int]) iter.Seq[int] {\n\treturn func(yield func(int) bool) {\n\t\tfor x := range items {\n\t\t\tif !yield(twice(x)) {\n\t\t\t\treturn\n\t\t\t}\n\t\t}\n\t}\n}\n\nfunc filtered(items iter.Seq[int]) iter.Seq[int] {\n\treturn func(yield func(int) bool) {\n\t\tfor x := range items {\n\t\t\tif big(x) && !yield(x) {\n\t\t\t\treturn\n\t\t\t}\n\t\t}\n\t}\n}\n\nfunc main() {\n\titems := slices.Values([]int{1, 2, 3})\n\tresult := slices.Collect(filtered(mapped(items)))\n\tfmt.Println(result)\n}\n"
+}

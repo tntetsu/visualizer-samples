@@ -55,6 +55,32 @@
 | `10-defer` | `defer` した呼び出しが動く時と順番（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer.json&view=lifetime)） | Go |
 | `10-defer-loop` | ループの中の `defer`（関数の終わりまで動かない）（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop.json&view=lifetime)） | Go |
 | `10-defer-loop-fixed` | 1 回分を関数に分けた `defer`（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop-fixed.json&view=lifetime)） | Go |
+| `11-this` | 取り出したメソッドの `this`（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F11-this.json&view=state)） | JavaScript |
+| `11-this-fixed` | `this` を失わない渡し方（アロー関数と `bind`）（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F11-this-fixed.json&view=state)） | JavaScript |
+| `12-string` | 文字列の `==` と `equals`（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F12-string.json&view=memory)） | Java |
+| `12-integer` | `Integer` の `==` と `equals`（127 と 128）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F12-integer.json&view=memory)） | Java |
+| `13-array` | 配列の `map` と `filter` が動く順番（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F13-array.json&view=exectrace)） | JavaScript |
+| `13-lazy` | イテレーターの `map` と `filter` が動く順番（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F13-lazy.json&view=exectrace)） | JavaScript |
+| `13-lazy` | `map` と `filter` が動く順番（遅延評価）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F13-lazy.json&view=exectrace)） | Python |
+| `13-lazy` | `map` と `filter` が動く順番（遅延評価）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F13-lazy.json&view=exectrace)） | Java |
+| `13-lazy` | `map` と `filter` が動く順番（遅延評価）（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F13-lazy.json&view=exectrace)） | Go |
+| `13-lazy` | `map` と `filter` が動く順番（遅延評価）（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F13-lazy.json&view=exectrace)） | Rust |
+| `14-bounds` | 配列の範囲の外に書く（[開く](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F14-bounds.json&view=colorbox)） | C |
+| `14-bounds-fixed` | 配列の範囲の中だけに書く（[開く](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F14-bounds-fixed.json&view=colorbox)） | C |
+| `15-rc` | `Rc` と `RefCell` で共有する（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-rc.json&view=memory)） | Rust |
+| `15-panic` | 借りている間に `borrow_mut` する（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-panic.json&view=memory)） | Rust |
+| `15-fixed` | 借りた値を先に返す（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-fixed.json&view=memory)） | Rust |
+| `16-closure` | ループの中で作った関数が覚える変数（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure.json&view=state)） | Python |
+| `16-closure-fixed` | ループの中で作った関数が覚える変数（既定値で直す）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure-fixed.json&view=state)） | Python |
+| `16-var` | ループの中で作った関数が覚える変数（`var`）（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F16-var.json&view=state)） | JavaScript |
+| `16-let` | ループの中で作った関数が覚える変数（`let`）（[開く](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F16-let.json&view=state)） | JavaScript |
+| `16-closure` | ループの中で作った関数が覚える変数（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F16-closure.json&view=state)） | Go |
+| `16-closure` | ラムダ式の `[&]` と `[=]`（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F16-closure.json&view=state)） | C++ |
+| `16-closure-error` | ループの中で作った関数が覚える変数（コンパイルエラー）（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F16-closure-error.json&view=state)） | Java |
+| `16-closure` | ループの中で作った関数が覚える変数（[開く](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F16-closure.json&view=state)） | Java |
+| `17-raii` | デストラクタが呼ばれる時と順番（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-raii.json&view=lifetime)） | C++ |
+| `17-new` | `new` したまま `delete` しない（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-new.json&view=lifetime)） | C++ |
+| `17-unique` | `unique_ptr` に片付けを任せる（[開く](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-unique.json&view=lifetime)） | C++ |
 
 ## 言語とアプリ
 

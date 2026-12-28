@@ -1,0 +1,4 @@
+{
+  "title": "Closures created in a loop (compile error)",
+  "code": "import java.util.ArrayList;\nimport java.util.List;\nimport java.util.function.Supplier;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Supplier<Integer>> fs = new ArrayList<>();\n        for (int i = 0; i < 3; i++) {\n            fs.add(() -> i);\n        }\n        for (Supplier<Integer> f : fs) {\n            System.out.println(f.get());\n        }\n    }\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "Closures created in a loop (let)",
+  "code": "const fs = [];\nfor (let i = 0; i < 3; i++) {\n  fs.push(() => i);\n}\n\nfor (const f of fs) {\n  console.log(f());\n}\n"
+}

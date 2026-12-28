@@ -1,0 +1,4 @@
+{
+  "title": "Closures created in a loop",
+  "code": "fs = []\nfor i in range(3):\n    fs.append(lambda: i)\n\nfor f in fs:\n    print(f())\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "文字列の == と equals",
+  "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"hello\";\n        String t = \"hello\";\n        String u = new String(\"hello\");\n        System.out.println(s == t);\n        System.out.println(s == u);\n        System.out.println(s.equals(u));\n    }\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "The order iterator map and filter run in",
+  "code": "function twice(x) {\n  console.log(\"twice\", x);\n  return x * 2;\n}\n\nfunction big(x) {\n  console.log(\"big?\", x);\n  return x > 2;\n}\n\nconst result = [1, 2, 3].values().map(twice).filter(big).toArray();\nconsole.log(result);\n"
+}

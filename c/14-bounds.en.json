@@ -1,0 +1,4 @@
+{
+  "title": "Writing past the end of an array",
+  "code": "#include <stdio.h>\n\nint main(void) {\n    int a[4];\n    for (int i = 0; i <= 4; i++) {\n        a[i] = i * 10;\n    }\n    printf(\"%d %d %d %d\\n\", a[0], a[1], a[2], a[3]);\n    return 0;\n}\n"
+}

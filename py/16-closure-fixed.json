@@ -1,0 +1,4 @@
+{
+  "title": "ループの中で作った関数が覚える変数（既定値で直す）",
+  "code": "fs = []\nfor i in range(3):\n    fs.append(lambda i=i: i)\n\nfor f in fs:\n    print(f())\n"
+}

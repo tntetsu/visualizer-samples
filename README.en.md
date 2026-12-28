@@ -55,6 +55,32 @@ Your code runs entirely in the browser and is never sent to a server.
 | `10-defer` | When deferred calls run, and in what order ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer.en.json&view=lifetime)) | Go |
 | `10-defer-loop` | `defer` inside a loop (nothing runs until the function ends) ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop.en.json&view=lifetime)) | Go |
 | `10-defer-loop-fixed` | `defer` in a function of its own, once per iteration ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F10-defer-loop-fixed.en.json&view=lifetime)) | Go |
+| `11-this` | `this` in a method taken out of its object ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F11-this.en.json&view=state)) | JavaScript |
+| `11-this-fixed` | keeping `this` with an arrow function or `bind` ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F11-this-fixed.en.json&view=state)) | JavaScript |
+| `12-string` | strings with `==` and `equals` ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F12-string.en.json&view=memory)) | Java |
+| `12-integer` | `Integer`s with `==` and `equals` (127 and 128) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F12-integer.en.json&view=memory)) | Java |
+| `13-array` | the order array `map` and `filter` run in ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F13-array.en.json&view=exectrace)) | JavaScript |
+| `13-lazy` | the order iterator `map` and `filter` run in ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F13-lazy.en.json&view=exectrace)) | JavaScript |
+| `13-lazy` | the order `map` and `filter` run in (lazy evaluation) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F13-lazy.en.json&view=exectrace)) | Python |
+| `13-lazy` | the order `map` and `filter` run in (lazy evaluation) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F13-lazy.en.json&view=exectrace)) | Java |
+| `13-lazy` | the order `map` and `filter` run in (lazy evaluation) ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F13-lazy.en.json&view=exectrace)) | Go |
+| `13-lazy` | the order `map` and `filter` run in (lazy evaluation) ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F13-lazy.en.json&view=exectrace)) | Rust |
+| `14-bounds` | writing past the end of an array ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F14-bounds.en.json&view=colorbox)) | C |
+| `14-bounds-fixed` | staying inside the array ([open](https://tntetsu.github.io/CppVisualizer/c/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fc%2F14-bounds-fixed.en.json&view=colorbox)) | C |
+| `15-rc` | sharing with `Rc` and `RefCell` ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-rc.en.json&view=memory)) | Rust |
+| `15-panic` | calling `borrow_mut` while borrowed ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-panic.en.json&view=memory)) | Rust |
+| `15-fixed` | giving the borrow back first ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F15-fixed.en.json&view=memory)) | Rust |
+| `16-closure` | closures created in a loop ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure.en.json&view=state)) | Python |
+| `16-closure-fixed` | closures created in a loop (fixed with a default argument) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure-fixed.en.json&view=state)) | Python |
+| `16-var` | closures created in a loop (`var`) ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F16-var.en.json&view=state)) | JavaScript |
+| `16-let` | closures created in a loop (`let`) ([open](https://tntetsu.github.io/JSVisualizer-preview/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjs%2F16-let.en.json&view=state)) | JavaScript |
+| `16-closure` | closures created in a loop ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F16-closure.en.json&view=state)) | Go |
+| `16-closure` | lambda captures `[&]` and `[=]` ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F16-closure.en.json&view=state)) | C++ |
+| `16-closure-error` | closures created in a loop (compile error) ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F16-closure-error.en.json&view=state)) | Java |
+| `16-closure` | closures created in a loop ([open](https://tntetsu.github.io/JavaVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fjava%2F16-closure.en.json&view=state)) | Java |
+| `17-raii` | when destructors run, and in what order ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-raii.en.json&view=lifetime)) | C++ |
+| `17-new` | `new` without `delete` ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-new.en.json&view=lifetime)) | C++ |
+| `17-unique` | letting `unique_ptr` clean up ([open](https://tntetsu.github.io/CppVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fcpp%2F17-unique.en.json&view=lifetime)) | C++ |
 
 ## Languages and apps
 

@@ -1,0 +1,4 @@
+{
+  "title": "The order stream map and filter run in",
+  "code": "import java.util.List;\nimport java.util.stream.Stream;\n\npublic class Main {\n    static int twice(int x) {\n        System.out.println(\"twice \" + x);\n        return x * 2;\n    }\n\n    static boolean big(int x) {\n        System.out.println(\"big? \" + x);\n        return x > 2;\n    }\n\n    public static void main(String[] args) {\n        List<Integer> result = Stream.of(1, 2, 3)\n            .map(x -> twice(x))\n            .filter(x -> big(x))\n            .toList();\n        System.out.println(result);\n    }\n}\n"
+}

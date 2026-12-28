@@ -1,0 +1,4 @@
+{
+  "title": "Integer の == と equals",
+  "code": "public class Main {\n    public static void main(String[] args) {\n        Integer a = 127;\n        Integer b = 127;\n        System.out.println(a == b);\n        Integer c = 128;\n        Integer d = 128;\n        System.out.println(c == d);\n        System.out.println(c.equals(d));\n    }\n}\n"
+}

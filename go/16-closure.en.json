@@ -1,0 +1,4 @@
+{
+  "title": "Closures created in a loop",
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar fs []func() int\n\tfor i := 0; i < 3; i++ {\n\t\tfs = append(fs, func() int { return i })\n\t}\n\n\tfor _, f := range fs {\n\t\tfmt.Println(f())\n\t}\n}\n"
+}

@@ -1,0 +1,4 @@
+{
+  "title": "取り出したメソッドの this",
+  "code": "class Counter {\n  constructor() {\n    this.count = 0;\n  }\n  up() {\n    this.count += 1;\n    console.log(this.count);\n  }\n}\n\nconst c = new Counter();\nc.up();\n\nconst f = c.up;\nf();\n"
+}

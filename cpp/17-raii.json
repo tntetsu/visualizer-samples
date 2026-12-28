@@ -1,0 +1,4 @@
+{
+  "title": "デストラクタが呼ばれる時と順番",
+  "code": "#include <iostream>\n#include <string>\n\nstruct File {\n    std::string name;\n    ~File() {\n        std::cout << \"close \" << name << std::endl;\n    }\n};\n\nstruct Lock {\n    std::string name;\n    ~Lock() {\n        std::cout << \"unlock \" << name << std::endl;\n    }\n};\n\nvoid work() {\n    File a{\"A\"};\n    {\n        File b{\"B\"};\n    }\n    Lock c{\"C\"};\n    std::cout << \"end of work\" << std::endl;\n}\n\nint main() {\n    work();\n    std::cout << \"done\" << std::endl;\n    return 0;\n}\n"
+}

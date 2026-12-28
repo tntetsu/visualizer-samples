@@ -1,0 +1,4 @@
+{
+  "title": "map と filter が動く順番",
+  "code": "def twice(x):\n    print(\"twice\", x)\n    return x * 2\n\ndef big(x):\n    print(\"big?\", x)\n    return x > 2\n\nresult = list(filter(big, map(twice, [1, 2, 3])))\nprint(result)\n"
+}
