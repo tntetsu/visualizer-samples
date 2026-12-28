@@ -1,0 +1,4 @@
+{
+  "title": "Closures created in a loop inside a function",
+  "code": "def make_fs():\n    fs = []\n    for i in range(3):\n        fs.append(lambda: i)\n    return fs\n\nfs = make_fs()\nfor f in fs:\n    print(f())\n"
+}

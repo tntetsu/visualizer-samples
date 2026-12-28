@@ -109,6 +109,7 @@
 | `23-slice` | スライスを渡す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-slice.json&view=state)） | Go |
 | `23-array` | 配列を渡す（[開く](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-array.json&view=state)） | Go |
 | `23-ref` | `&mut` で渡す（[開く](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F23-ref.json&view=state)） | Rust |
+| `16-closure-func` | ループの中で作った関数が覚える変数（関数の中のループ）（[開く](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure-func.json&view=state)） | Python |
 
 ## 言語とアプリ
 

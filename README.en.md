@@ -109,6 +109,7 @@ Your code runs entirely in the browser and is never sent to a server.
 | `23-slice` | passing a slice ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-slice.en.json&view=state)) | Go |
 | `23-array` | passing an array ([open](https://tntetsu.github.io/GoVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fgo%2F23-array.en.json&view=state)) | Go |
 | `23-ref` | passing with `&mut` ([open](https://tntetsu.github.io/RsVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Frs%2F23-ref.en.json&view=state)) | Rust |
+| `16-closure-func` | closures created in a loop (inside a function) ([open](https://tntetsu.github.io/PyVisualizer/?code=https%3A%2F%2Ftntetsu.github.io%2Fvisualizer-samples%2Fpy%2F16-closure-func.en.json&view=state)) | Python |
 
 ## Languages and apps
 
